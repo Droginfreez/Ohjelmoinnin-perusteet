@@ -1,6 +1,8 @@
 #Ohjelmointiprojekti - Joonatan Karhu
 
 #Osion 1 funktio
+#T‰ss‰ viikkoteht‰v‰ss‰ ei tullut mit‰‰n uutta, sill‰ olin aikaisemmassa koulutuksessa ohjelmoinut javascriptill‰ 
+#ja sit‰ pystyi helposti soveltamaan t‰h‰n
 def Osio1():
   print("-- Osio 1 --")
 numero1 = int(input("Anna luku 1: "))
