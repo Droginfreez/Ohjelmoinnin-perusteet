@@ -1,8 +1,6 @@
 #Ohjelmointiprojekti - Joonatan Karhu
 
 #Osion 1 funktio
-#T‰ss‰ viikkoteht‰v‰ss‰ ei tullut mit‰‰n uutta, sill‰ olin aikaisemmassa koulutuksessa ohjelmoinut javascriptill‰ 
-#ja sit‰ pystyi helposti soveltamaan t‰h‰n
 def Osio1():
   print("-- Osio 1 --")
 numero1 = int(input("Anna luku 1: "))
@@ -30,11 +28,8 @@ def Osio5():
 
 #Ylle kirjoitettujen funktioiden kutsut ja kommentti siit‰ mit‰ opit kyseisess‰ osiossa:
 
-#T‰ss‰ osiossa k‰siteltiin esiteltiin muuttujat, input ja output.
-#Muuttujat ja niiden tyypit j‰iv‰t viel‰ hieman ep‰selviksi,
-#mutta niit‰ k‰yd‰‰n l‰pi seuraavalla kerralla tarkemmin.
-#Ymm‰rsin kuitenkin miten k‰ytt‰j‰n antamaa syˆtett‰
-#voidaan k‰ytt‰‰ ohjelmassa esim. laskutoimituksien suorittamiseen. 
+#T‰ss‰ viikkoteht‰v‰ss‰ ei tullut mit‰‰n uutta, sill‰ olin aikaisemmassa koulutuksessa ohjelmoinut javalla 
+#ja sit‰ pystyi helposti soveltamaan t‰h‰n
 Osio1()
 
 #Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
