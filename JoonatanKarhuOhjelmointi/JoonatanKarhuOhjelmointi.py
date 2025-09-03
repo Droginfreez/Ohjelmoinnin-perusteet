@@ -1,4 +1,4 @@
-#Ohjelmointiprojekti - Joonatan Karhu
+Ôªø#Ohjelmointiprojekti - Joonatan Karhu
 
 #Osion 1 funktio
 def Osio1():
@@ -26,20 +26,20 @@ def Osio5():
 
 #Kirjoita loppuosioiden funktiot samalla kaavalla...
 
-#Ylle kirjoitettujen funktioiden kutsut ja kommentti siit‰ mit‰ opit kyseisess‰ osiossa:
+#Ylle kirjoitettujen funktioiden kutsut ja kommentti siit√§ mit√§ opit kyseisess√§ osiossa:
 
-#T‰ss‰ viikkoteht‰v‰ss‰ ei tullut mit‰‰n uutta, sill‰ olin aikaisemmassa koulutuksessa ohjelmoinut javalla 
-#ja sit‰ pystyi helposti soveltamaan t‰h‰n
+#T√§ss√§ viikkoteht√§v√§ss√§ ei tullut mit√§√§n uutta, sill√§ olin aikaisemmassa koulutuksessa ohjelmoinut javalla 
+#ja sit√§ pystyi helposti soveltamaan t√§h√§n
 Osio1()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio2()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio3()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio4()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio5()
