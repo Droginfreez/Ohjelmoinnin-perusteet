@@ -1,4 +1,4 @@
-#Ohjelmointiprojekti - Joonatan Karhu
+﻿#Ohjelmointiprojekti - Joonatan Karhu
 
 # -*- coding: utf-8 -*-
 
