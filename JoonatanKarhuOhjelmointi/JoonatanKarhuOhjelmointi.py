@@ -36,7 +36,8 @@ def Osio5():
 #ja sitä pystyi helposti soveltamaan tähän
 Osio1()
 
-#Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
+#Viikkotehtävä 2 piti vähän virkistellä muistia tyypeistä ja muuttujista, mutta aika hyvin oli mielessä
+#miten niitä hyödynnetään. Aluksi yritin tehdä "tuenMaara" kohtaa ilman liukuluku- tyyppiä ja tulokseksi tuli sekalaisia numeroita.
 Osio2()
 
 #Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
