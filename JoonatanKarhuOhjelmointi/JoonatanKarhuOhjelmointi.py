@@ -1,7 +1,5 @@
 ﻿#Ohjelmointiprojekti - Joonatan Karhu
 
-# -*- coding: utf-8 -*-
-
 #Osion 1 funktio
 def Osio1():
   print("-- Osio 1 --")
