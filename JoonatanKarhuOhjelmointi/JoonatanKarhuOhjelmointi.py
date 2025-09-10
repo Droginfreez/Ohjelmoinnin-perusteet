@@ -1,5 +1,7 @@
 #Ohjelmointiprojekti - Joonatan Karhu
 
+# -*- coding: utf-8 -*-
+
 #Osion 1 funktio
 def Osio1():
   print("-- Osio 1 --")
@@ -11,6 +13,10 @@ print("Tulos on " +str(tulos))
 #Osion 2 funktio
 def Osio2():
   print("-- Osio 2 --")
+  kuukaudet = int(input("Anna tukikuukaudet: "))
+  tuenMaara = float(input("Anna opintotuen m√§√§r√§: "))
+  kokonaisTuki = kuukaudet * tuenMaara
+  print("Opintotuen m√§√§r√§ on " +str(kokonaisTuki) + "‚Ç¨ vuodessa")
 
 #Osion 3 funktio
 def Osio3():
@@ -26,20 +32,20 @@ def Osio5():
 
 #Kirjoita loppuosioiden funktiot samalla kaavalla...
 
-#Ylle kirjoitettujen funktioiden kutsut ja kommentti siit‰ mit‰ opit kyseisess‰ osiossa:
+#Ylle kirjoitettujen funktioiden kutsut ja kommentti siit√§ mit√§ opit kyseisess√§ osiossa:
 
-#T‰ss‰ viikkoteht‰v‰ss‰ ei tullut mit‰‰n uutta, sill‰ olin aikaisemmassa koulutuksessa ohjelmoinut javalla 
-#ja sit‰ pystyi helposti soveltamaan t‰h‰n
+#T√§ss√§ viikkoteht√§v√§ss√§ ei tullut mit√§√§n uutta, sill√§ olin aikaisemmassa koulutuksessa ohjelmoinut javalla 
+#ja sit√§ pystyi helposti soveltamaan t√§h√§n
 Osio1()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio2()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio3()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio4()
 
-#Kommentoi osiossa k‰siteltyj‰ asioita ja kerro mit‰ opit osiossa ja/tai mik‰ j‰i ep‰selv‰ksi.
+#Kommentoi osiossa k√§siteltyj√§ asioita ja kerro mit√§ opit osiossa ja/tai mik√§ j√§i ep√§selv√§ksi.
 Osio5()
