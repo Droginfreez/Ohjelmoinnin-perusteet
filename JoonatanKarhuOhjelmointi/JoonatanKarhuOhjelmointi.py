@@ -28,10 +28,11 @@ def Osio2():
 
 #Osion 3 funktio
 def Osio3():
+  print("0 - Lopeta ohjelma")
   print("1 - Plus-laskin ")
   print("2 - Opintotuki")
   print("3 - Ohjeet")
-  valitseOsio = input("Valitse toiminto 1-3: ")
+  valitseOsio = input("Valitse toiminto 0-3: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -47,6 +48,10 @@ def Osio3():
   
   elif (valitseOsio == "5"):
     Osio5()
+    
+  elif (valitseOsio == "0"):
+    print("Suljetaan ohjelma")
+    return()
 
   else:
     print("Syötä vaadittu arvo")
