@@ -32,7 +32,8 @@ def Osio3():
   print("1 - Plus-laskin ")
   print("2 - Opintotuki")
   print("3 - Ohjeet")
-  valitseOsio = input("Valitse toiminto 0-3: ")
+  print("4 - Nelilaskin")
+  valitseOsio = input("Valitse toiminto 0-4: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -61,6 +62,25 @@ def Osio3():
 #Osion 4 funktio
 def Osio4():
   print("-- Osio 4 --")
+  luku1 = int(input("Anna luku 1: "))
+  luku2 = int(input("Syötä luku 2: "))
+  plus = luku1 + luku2
+  miinus1 = luku1 - luku2
+  miinus2 = luku2 - luku1
+  kerto = luku1 * luku2
+  jako1 = luku1 / luku2
+  jako2 = luku2 / luku1
+  jakojaannos1 = luku1 % luku2
+  jakojaannos2 = luku2 % luku1
+  print (f"{luku1} + {luku2} = {plus}" )
+  print (f"{luku1} - {luku2} = {miinus1}" )
+  print (f"{luku2} - {luku1} = {miinus2}" )
+  print (f"{luku1} * {luku2} = {kerto}" )
+  print (f"{luku1} / {luku2} = {jako1}" )
+  print (f"{luku2} / {luku1} = {jako2}" )
+  print (f"{luku1} % {luku2} = {jakojaannos1}" )
+  print (f"{luku2} % {luku1} = {jakojaannos2}" )
+  print("")
   Osio3()
 
 #Osion 5 funktio
@@ -82,10 +102,12 @@ Osio3()
 #miten niitä hyödynnetään. Aluksi yritin tehdä "tuenMaara" kohtaa ilman liukuluku- tyyppiä ja tulokseksi tuli sekalaisia numeroita.
 #Osio2()
 
-#Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
+#Viikkotehtävä 3 olin tehnyt samantapaisia valikoita ohjelmiini aikaisemmin, joten sen tekeminen ei tuottanut vaikeuksia
 #Osio3()
 
-#Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
+#Viikkotehtävä 4 Meni nopeasti ja vaivattomasti, "print" lauseketta kirjoittaessa oli jäänyt + merkki puuttumaan
+#ja hain netistä apua kun en huomannut ongelmaa
+#ja print(f"") käyttäminen on ilmeisesti käytännöllisempi tapa numeroiden ja tekstin printtaukseen.
 #Osio4()
 
 #Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
