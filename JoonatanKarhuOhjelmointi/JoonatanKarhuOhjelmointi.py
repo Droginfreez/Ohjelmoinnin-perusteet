@@ -33,7 +33,8 @@ def Osio3():
   print("2 - Opintotuki")
   print("3 - Ohjeet")
   print("4 - Nelilaskin")
-  valitseOsio = input("Valitse toiminto 0-4: ")
+  print("5 - Alkuluku")
+  valitseOsio = input("Valitse toiminto 0-5: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -86,6 +87,22 @@ def Osio4():
 #Osion 5 funktio
 def Osio5():
   print("-- Osio 5 --")
+  print("**Alkuluku**")
+  onAlkuLuku = False
+  alku = int(input("Syötä luku tarkistaaksesi onko se alkuluku: "))
+  if (alku <= 1):
+    print("Luku " + str(alku)+ " ei ole alkuluku")
+  elif (alku > 1):
+    for i in range (2, alku):
+      if (alku % i) == 0:
+        break
+    else:
+      onAlkuLuku = True
+    if (onAlkuLuku == True):
+      print("Luku " + str(alku) + " on alkuluku")
+    else:
+      print("Luku " + str(alku) + " ei ole alkuluku")
+  print("")
   Osio3()
   
 Osio3()
