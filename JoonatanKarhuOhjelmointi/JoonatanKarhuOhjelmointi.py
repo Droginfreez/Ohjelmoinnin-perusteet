@@ -124,8 +124,8 @@ Osio3()
 
 #Viikkotehtävä 4 Meni nopeasti ja vaivattomasti, "print" lauseketta kirjoittaessa oli jäänyt + merkki puuttumaan
 #ja hain netistä apua kun en huomannut ongelmaa
-#ja print(f"") käyttäminen on ilmeisesti käytännöllisempi tapa numeroiden ja tekstin printtaukseen.
+#ja samalla selvisi että print(f"") käyttäminen on ilmeisesti käytännöllisempi tapa numeroiden ja tekstin printtaukseen.
 #Osio4()
 
-#Kommentoi osiossa käsiteltyjä asioita ja kerro mitä opit osiossa ja/tai mikä jäi epäselväksi.
+#Osio 5 viikkotehtävä oli aika helppo ja nopea tehdä, katsoin netistä vähän apua for- loopin tekemiseen
 #Osio5()
