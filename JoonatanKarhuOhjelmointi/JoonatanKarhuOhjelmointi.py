@@ -34,7 +34,8 @@ def Osio3():
   print("3 - Ohjeet")
   print("4 - Nelilaskin")
   print("5 - Alkuluku")
-  valitseOsio = input("Valitse toiminto 0-5: ")
+  print("6 - NigerianIp")
+  valitseOsio = input("Valitse toiminto 0-6: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -50,6 +51,9 @@ def Osio3():
   
   elif (valitseOsio == "5"):
     Osio5()
+    
+  elif (valitseOsio == "6"):
+    Osio6()
     
   elif (valitseOsio == "0"):
     print("Suljetaan ohjelma")
@@ -105,6 +109,32 @@ def Osio5():
   print("")
   Osio3()
   
+def Osio6():
+  ipAddresses = {
+    "1.172.152.0 / 21": "Finland",
+    "31.204.64.96 / 27": "Finland",
+    "31.204.65.64 / 27": "Finland",
+    "41.57.120.0 / 22": "Nigeria",
+    "31.204.66.96 / 27": "Finland",
+    "41.58.0.0 / 16": "Nigeria",
+    "31.217.192.0 / 21": "Finland",
+    "32.42.136.9 / 29": "Finland",
+    "32.106.148.0 / 24": "Finland",
+    "41.67.128.0 / 18": "Nigeria",
+    "32.106.181.0 / 24": "Finland",
+    "32.106.182.0 / 24": "Finland"
+  }
+  nigerianIPs = []
+  for ip, country in ipAddresses.items():
+    if country == "Nigeria":
+        nigerianIPs.append(ip)
+  print("Nigerialaiset IP-osoitteet:")
+  for ip in nigerianIPs:
+    print(ip)
+  print("")
+  Osio3()
+  
+
 Osio3()
 
 #Kirjoita loppuosioiden funktiot samalla kaavalla...
