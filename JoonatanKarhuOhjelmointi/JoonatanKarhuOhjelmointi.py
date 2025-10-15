@@ -1,5 +1,5 @@
 ﻿#Ohjelmointiprojekti - Joonatan Karhu
-
+import random
 
 
 #Osion 1 funktio
@@ -35,7 +35,8 @@ def Osio3():
   print("4 - Nelilaskin")
   print("5 - Alkuluku")
   print("6 - NigerianIp")
-  valitseOsio = input("Valitse toiminto 0-6: ")
+  print("7 - Satunnaiset luvut")
+  valitseOsio = input("Valitse toiminto 0-7: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -54,6 +55,9 @@ def Osio3():
     
   elif (valitseOsio == "6"):
     Osio6()
+  
+  elif (valitseOsio == "7"):
+    Osio7()
     
   elif (valitseOsio == "0"):
     print("Suljetaan ohjelma")
@@ -133,10 +137,55 @@ def Osio6():
     print(ip)
   print("")
   Osio3()
+
+random_numerot = []
+def Osio7():
+  x=0
+  while (x < 40):
+    luku = random.randint(-10,10)
+    random_numerot.append(luku)
+    x+=1
+  Odds()
+  Evens()
+  Positives()
+  Negatives()
+  HowManyZeros()
   
+def Odds():
+  print("\nParittomat luvut:")
+  for i in random_numerot:
+    if i % 2 != 0:
+      print(i, end=" ")
+  print()
+  
+def Evens():
+  print("\nParilliset luvut:")
+  for i in random_numerot:
+    if i % 2 == 0:
+      print(i, end=" ")
+  print()
+  
+def Positives():
+  print("\nPositiiviset luvut:")
+  for i in random_numerot:
+    if i > 0:
+      print(i, end=" ")
+  print()
+      
+def Negatives():
+  print("\nNegatiiviset luvut:")
+  for i in random_numerot:
+    if i < 0:
+      print(i, end=" ")
+  print()
 
+def HowManyZeros():
+  print("\nNollat:")
+  for i in random_numerot:
+    if i == 0:
+      print(i, end= " ")
+  print()
 Osio3()
-
 #Kirjoita loppuosioiden funktiot samalla kaavalla...
 
 #Ylle kirjoitettujen funktioiden kutsut ja kommentti siitä mitä opit kyseisessä osiossa:
@@ -159,3 +208,9 @@ Osio3()
 
 #Osio 5 viikkotehtävä oli aika helppo ja nopea tehdä, katsoin netistä vähän apua for- loopin tekemiseen
 #Osio5()
+
+#Osio 6 viikkotehtävässä ei ollut pahemmin haasteita piti katsoa appendin käyttöön vähän apua
+#Osio6()
+
+#Osio 7 Viikkotehtävässä selvitin ensiksi miten saan satunnaisia lukuja generoitua ja tein sen importtaamalla "random" kirjaston
+#itse listan muodostaminen loopilla sekä lukujen seulominen oli yksinkertaista
