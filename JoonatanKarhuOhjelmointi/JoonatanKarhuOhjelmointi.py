@@ -36,7 +36,8 @@ def Osio3():
   print("5 - Alkuluku")
   print("6 - NigerianIp")
   print("7 - Satunnaiset luvut")
-  valitseOsio = input("Valitse toiminto 0-7: ")
+  print("8 - Asennustiedosto")
+  valitseOsio = input("Valitse toiminto 0-8: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -58,6 +59,9 @@ def Osio3():
   
   elif (valitseOsio == "7"):
     Osio7()
+    
+  elif (valitseOsio == "8"):
+    Osio8()
     
   elif (valitseOsio == "0"):
     print("Suljetaan ohjelma")
@@ -185,6 +189,33 @@ def HowManyZeros():
     if i == 0:
       print(i, end= " ")
   print()
+  
+def Osio8():
+  input_name = input("Syötä nimi: ")
+  input_organization = input("Syötä organisaation nimi: ")
+  input_server = input("Syötä serverin ip-osoite: ")
+  input_port = input("Syötä portti: ")
+  input_file = input("Syötä tiedostonimi: ")
+  output_filename = input("Anna uuden .ini-tiedoston nimi: ")
+  
+  multi_line_string = ("; last modified 1 April 2001 by John Doe\n"
+  "[owner]\n"
+  "name=" + input_name + "\n"
+  "organization=" + input_organization + "\n"
+  "\n"
+  "[database]\n"
+  "; use IP address in case network name resolution is not working\n"
+  "server=" + input_server + "\n"
+  "port=" + input_port + "\n"
+  "file='" + input_file + "'\n")
+  
+  with open(output_filename, "w", encoding="utf-8") as f:
+    f.write(multi_line_string)
+
+  print(f"INI-tiedosto '{output_filename}' luotu onnistuneesti!")
+  Osio3()
+
+
 Osio3()
 #Kirjoita loppuosioiden funktiot samalla kaavalla...
 
@@ -214,3 +245,6 @@ Osio3()
 
 #Osio 7 Viikkotehtävässä selvitin ensiksi miten saan satunnaisia lukuja generoitua ja tein sen importtaamalla "random" kirjaston
 #itse listan muodostaminen loopilla sekä lukujen seulominen oli yksinkertaista
+
+#Osio 8 Viikkotehtävä oli aika helppo tehdä esimerkkikoodin avulla, lisäsin vain käyttäjän syötteen kysyvät kentät
+#Sekä tiedoston luomisen kuten tuntitehtävässä
