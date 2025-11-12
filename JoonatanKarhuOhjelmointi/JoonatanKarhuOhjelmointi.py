@@ -1,5 +1,6 @@
 ﻿#Ohjelmointiprojekti - Joonatan Karhu
 import random
+import psutil
 
 
 #Osion 1 funktio
@@ -37,6 +38,9 @@ def Osio3():
   print("6 - NigerianIp")
   print("7 - Satunnaiset luvut")
   print("8 - Asennustiedosto")
+  print("9 - IpAddress")
+  print("10 - PsUtil")
+  
   valitseOsio = input("Valitse toiminto 0-8: ")
   
   if (valitseOsio == "1"):
@@ -62,6 +66,12 @@ def Osio3():
     
   elif (valitseOsio == "8"):
     Osio8()
+    
+  elif (valitseOsio == "9"):
+    Osio9()
+  
+  elif (valitseOsio == "10"):
+    Osio10()
     
   elif (valitseOsio == "0"):
     print("Suljetaan ohjelma")
@@ -214,6 +224,16 @@ def Osio8():
 
   print(f"INI-tiedosto '{output_filename}' luotu onnistuneesti!")
   Osio3()
+  
+def Osio9():
+  ()
+  
+def Osio10():
+    print("--Osio 10--")
+    psutil.net_io_counters(pernic=True)
+    psutil.net_connections()
+    psutil.net_if_addrs()
+    psutil.net_if_stats()
 
 
 Osio3()
