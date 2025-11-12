@@ -1,0 +1,10 @@
+; last modified 1 April 2001 by John Doe
+[owner]
+name=joo
+organization=xamk
+
+[database]
+; use IP address in case network name resolution is not working
+server=192.168.163.1
+port=80
+file='mats'
