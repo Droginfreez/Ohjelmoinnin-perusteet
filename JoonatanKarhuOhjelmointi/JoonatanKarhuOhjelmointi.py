@@ -41,7 +41,7 @@ def Osio3():
   print("9 - IpAddress")
   print("10 - PsUtil")
   
-  valitseOsio = input("Valitse toiminto 0-8: ")
+  valitseOsio = input("Valitse toiminto 0-10: ")
   
   if (valitseOsio == "1"):
     Osio1()
@@ -199,6 +199,7 @@ def HowManyZeros():
     if i == 0:
       print(i, end= " ")
   print()
+  Osio3()
   
 def Osio8():
   input_name = input("Syötä nimi: ")
@@ -226,8 +227,33 @@ def Osio8():
   Osio3()
   
 def Osio9():
-  ()
-  
+    print("-- Osio 9 --")
+    class IPAddress:
+        def __init__(self, ip, hostname, asn, isp):
+            self.ip = ip
+            self.hostname = hostname
+            self.asn = asn
+            self.isp = isp
+
+        def Printdetails(self):
+            print(self.ip, self.hostname, self.asn, self.isp)
+    IPAddresses = []
+    while True:
+
+      ip = input("Syötä IP-osoite: ")
+      hostname = input("Syötä hostname: ")
+      asn = int(input("Syötä ASN: "))
+      isp = input("Syötä ISP: ")
+
+      ip_object = IPAddress(ip, hostname, asn, isp)
+      IPAddresses.append(ip_object)
+
+      for ip_obj in IPAddresses:
+        ip_obj.Printdetails()
+
+      uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä' "))
+      if uusi_ip != "K" and uusi_ip != "Kyllä":
+        break
 def Osio10():
     print("--Osio 10--")
     psutil.net_io_counters(pernic=True)
