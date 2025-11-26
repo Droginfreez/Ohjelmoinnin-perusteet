@@ -256,10 +256,10 @@ def Osio9():
         break
 def Osio10():
     print("--Osio 10--")
-    psutil.net_io_counters(pernic=True)
-    psutil.net_connections()
-    psutil.net_if_addrs()
-    psutil.net_if_stats()
+    #print(psutil.net_io_counters(pernic=True))
+    print(psutil.net_if_addrs()['WLAN'][1])
+    print(psutil.net_if_stats()['WLAN'])
+    #print(psutil.net_connections())
 
 
 Osio3()
