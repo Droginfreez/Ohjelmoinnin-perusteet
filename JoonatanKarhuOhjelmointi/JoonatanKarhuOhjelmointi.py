@@ -294,3 +294,5 @@ Osio3()
 
 #Osio 8 Viikkotehtävä oli aika helppo tehdä esimerkkikoodin avulla, lisäsin vain käyttäjän syötteen kysyvät kentät
 #Sekä tiedoston luomisen kuten tuntitehtävässä
+
+#Osio 9 Viikkotehtävää varten piti katsoa vähän luokkien toimintaa, mutta itse koodin kirjoittaminen oli yksinkertaista
