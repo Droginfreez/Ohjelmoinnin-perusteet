@@ -251,7 +251,7 @@ def Osio9():
       for ip_obj in IPAddresses:
         ip_obj.Printdetails()
 
-      uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä' "))
+      uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä', syötä jotain muuta jos haluat lopettaa ohjelman suorituksen"))
       if uusi_ip != "K" and uusi_ip != "Kyllä":
         break
 def Osio10():
