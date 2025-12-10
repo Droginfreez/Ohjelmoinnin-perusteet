@@ -260,17 +260,17 @@ def Osio9():
         break
 def Osio10():
     print("--Osio 10--")
-    print(psutil.net_io_counters(pernic=True))
+    #print(psutil.net_io_counters(pernic=True))
     #Verkkoliikennetilastot
     
     print(psutil.net_if_addrs()['WLAN'][1])
     #Verkkokortin IP ja MAC-osoitetiedot
     
     
-    print(psutil.net_if_stats()['WLAN'])
+    #print(psutil.net_if_stats()['WLAN'])
     #kertoo verkkokortin ominaisuudet ja tilan
     
-    print(psutil.net_connections())
+    #print(psutil.net_connections())
     #palauttaa listan kaikista järjestelmän verkko-yhteyksistä
     
 
