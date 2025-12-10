@@ -1,6 +1,7 @@
 ﻿#Ohjelmointiprojekti - Joonatan Karhu
 import random
 import psutil
+import configparser
 
 
 #Osion 1 funktio
@@ -128,6 +129,7 @@ def Osio5():
   Osio3()
   
 def Osio6():
+  print("--Osio 6--")
   ipAddresses = {
     "1.172.152.0 / 21": "Finland",
     "31.204.64.96 / 27": "Finland",
@@ -154,6 +156,7 @@ def Osio6():
 
 random_numerot = []
 def Osio7():
+  print("--Osio 7--")
   x=0
   while (x < 40):
     luku = random.randint(-10,10)
@@ -202,6 +205,7 @@ def HowManyZeros():
   Osio3()
   
 def Osio8():
+  print("--Osio 8--")
   input_name = input("Syötä nimi: ")
   input_organization = input("Syötä organisaation nimi: ")
   input_server = input("Syötä serverin ip-osoite: ")
@@ -256,10 +260,19 @@ def Osio9():
         break
 def Osio10():
     print("--Osio 10--")
-    #print(psutil.net_io_counters(pernic=True))
+    print(psutil.net_io_counters(pernic=True))
+    #Verkkoliikennetilastot
+    
     print(psutil.net_if_addrs()['WLAN'][1])
+    #Verkkokortin IP ja MAC-osoitetiedot
+    
+    
     print(psutil.net_if_stats()['WLAN'])
-    #print(psutil.net_connections())
+    #kertoo verkkokortin ominaisuudet ja tilan
+    
+    print(psutil.net_connections())
+    #palauttaa listan kaikista järjestelmän verkko-yhteyksistä
+    
 
 
 Osio3()
@@ -296,3 +309,5 @@ Osio3()
 #Sekä tiedoston luomisen kuten tuntitehtävässä
 
 #Osio 9 Viikkotehtävää varten piti katsoa vähän luokkien toimintaa, mutta itse koodin kirjoittaminen oli yksinkertaista
+
+#Osio 10 katsoin netistä sekä psutilin dokumentaatiosta sen toimintaa, jolloin Psutilin käyttö oli helppoa
