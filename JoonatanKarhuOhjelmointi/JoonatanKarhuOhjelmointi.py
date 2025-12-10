@@ -30,58 +30,58 @@ def Osio2():
 
 #Osion 3 funktio
 def Osio3():
-  print("0 - Lopeta ohjelma")
-  print("1 - Plus-laskin ")
-  print("2 - Opintotuki")
-  print("3 - Ohjeet")
-  print("4 - Nelilaskin")
-  print("5 - Alkuluku")
-  print("6 - NigerianIp")
-  print("7 - Satunnaiset luvut")
-  print("8 - Asennustiedosto")
-  print("9 - IpAddress")
-  print("10 - PsUtil")
+  while True:
+    print("0 - Lopeta ohjelma")
+    print("1 - Plus-laskin ")
+    print("2 - Opintotuki")
+    print("3 - Ohjeet")
+    print("4 - Nelilaskin")
+    print("5 - Alkuluku")
+    print("6 - NigerianIp")
+    print("7 - Satunnaiset luvut")
+    print("8 - Asennustiedosto")
+    print("9 - IpAddress")
+    print("10 - PsUtil")
   
-  valitseOsio = input("Valitse toiminto 0-10: ")
+    valitseOsio = input("Valitse toiminto 0-10: ")
   
-  if (valitseOsio == "1"):
-    Osio1()
+    if (valitseOsio == "1"):
+      Osio1()
     
-  elif (valitseOsio == "2"):
-    Osio2()
+    elif (valitseOsio == "2"):
+      Osio2()
     
-  elif (valitseOsio == "3"):
-    Osio3()
+    elif (valitseOsio == "3"):
+      Osio3()
     
-  elif (valitseOsio == "4"):
-    Osio4()
+    elif (valitseOsio == "4"):
+      Osio4()
   
-  elif (valitseOsio == "5"):
-    Osio5()
+    elif (valitseOsio == "5"):
+      Osio5()
     
-  elif (valitseOsio == "6"):
-    Osio6()
+    elif (valitseOsio == "6"):
+      Osio6()
   
-  elif (valitseOsio == "7"):
-    Osio7()
+    elif (valitseOsio == "7"):
+      Osio7()
     
-  elif (valitseOsio == "8"):
-    Osio8()
+    elif (valitseOsio == "8"):
+      Osio8()
     
-  elif (valitseOsio == "9"):
-    Osio9()
+    elif (valitseOsio == "9"):
+      Osio9()
   
-  elif (valitseOsio == "10"):
-    Osio10()
+    elif (valitseOsio == "10"):
+      Osio10()
     
-  elif (valitseOsio == "0"):
-    print("Suljetaan ohjelma")
-    return()
+    elif (valitseOsio == "0"):
+      print("Suljetaan ohjelma")
+      break
 
-  else:
-    print("Syötä vaadittu arvo")
-    print()
-    Osio3()
+    else:
+      print("Syötä vaadittu arvo")
+      print()
 
 #Osion 4 funktio
 def Osio4():
@@ -105,7 +105,6 @@ def Osio4():
   print (f"{luku1} % {luku2} = {jakojaannos1}" )
   print (f"{luku2} % {luku1} = {jakojaannos2}" )
   print("")
-  Osio3()
 
 #Osion 5 funktio
 def Osio5():
@@ -126,7 +125,6 @@ def Osio5():
     else:
       print("Luku " + str(alku) + " ei ole alkuluku")
   print("")
-  Osio3()
   
 def Osio6():
   print("--Osio 6--")
@@ -152,7 +150,6 @@ def Osio6():
   for ip in nigerianIPs:
     print(ip)
   print("")
-  Osio3()
 
 random_numerot = []
 def Osio7():
@@ -202,7 +199,6 @@ def HowManyZeros():
     if i == 0:
       print(i, end= " ")
   print()
-  Osio3()
   
 def Osio8():
   print("--Osio 8--")
@@ -228,7 +224,6 @@ def Osio8():
     f.write(multi_line_string)
 
   print(f"INI-tiedosto '{output_filename}' luotu onnistuneesti!")
-  Osio3()
   
 def Osio9():
     print("-- Osio 9 --")
@@ -258,19 +253,20 @@ def Osio9():
       uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä', syötä jotain muuta jos haluat lopettaa ohjelman suorituksen"))
       if uusi_ip != "K" and uusi_ip != "Kyllä":
         break
+      
 def Osio10():
     print("--Osio 10--")
-    #print(psutil.net_io_counters(pernic=True))
+    print(psutil.net_io_counters(pernic=True))
     #Verkkoliikennetilastot
     
     print(psutil.net_if_addrs()['WLAN'][1])
     #Verkkokortin IP ja MAC-osoitetiedot
     
     
-    #print(psutil.net_if_stats()['WLAN'])
+    print(psutil.net_if_stats()['WLAN'])
     #kertoo verkkokortin ominaisuudet ja tilan
     
-    #print(psutil.net_connections())
+    print(psutil.net_connections())
     #palauttaa listan kaikista järjestelmän verkko-yhteyksistä
     
 
