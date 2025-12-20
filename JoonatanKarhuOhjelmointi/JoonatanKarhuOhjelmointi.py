@@ -1,7 +1,7 @@
 ﻿#Ohjelmointiprojekti - Joonatan Karhu
 import random
 import psutil
-import configparser
+
 
 
 #Osion 1 funktio
@@ -305,3 +305,5 @@ Osio3()
 #Osio 9 Viikkotehtävää varten piti katsoa vähän luokkien toimintaa, mutta itse koodin kirjoittaminen oli yksinkertaista
 
 #Osio 10 katsoin netistä sekä psutilin dokumentaatiosta sen toimintaa, jolloin Psutilin käyttö oli helppoa
+
+#Ohjelmointiprojektin viimeistely meni sujuvasti, tein validoinnin vain osiovalikkoon, sekä siistin koodia hieman
