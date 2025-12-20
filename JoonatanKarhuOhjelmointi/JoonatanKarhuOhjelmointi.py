@@ -12,7 +12,6 @@ def Osio1():
   tulos = numero1 + numero2
   print("Tulos on " +str(tulos))
   print("")
-  Osio3()
 
 #Osion 2 funktio
 def Osio2():
@@ -26,7 +25,6 @@ def Osio2():
   kokonaisTuki = kuukaudet * tuenMaara
   print("Opintotuen määrä on " +str(kokonaisTuki) + "€ vuodessa")
   print("")
-  Osio3()
 
 #Osion 3 funktio
 def Osio3():
@@ -43,45 +41,44 @@ def Osio3():
     print("9 - IpAddress")
     print("10 - PsUtil")
   
-    valitseOsio = input("Valitse toiminto 0-10: ")
-  
-    if (valitseOsio == "1"):
-      Osio1()
-    
-    elif (valitseOsio == "2"):
-      Osio2()
-    
-    elif (valitseOsio == "3"):
-      Osio3()
-    
-    elif (valitseOsio == "4"):
-      Osio4()
-  
-    elif (valitseOsio == "5"):
-      Osio5()
-    
-    elif (valitseOsio == "6"):
-      Osio6()
-  
-    elif (valitseOsio == "7"):
-      Osio7()
-    
-    elif (valitseOsio == "8"):
-      Osio8()
-    
-    elif (valitseOsio == "9"):
-      Osio9()
-  
-    elif (valitseOsio == "10"):
-      Osio10()
-    
-    elif (valitseOsio == "0"):
+
+    try:
+      valitseOsio = int(input("Valitse toiminto 0-10: "))
+    except ValueError:
+      print("Väärä syöte, syötä kokonaisluku väliltä 0-10")
+      print("")
+      continue
+
+    if not (0 <= valitseOsio <= 10):
+      print("Väärä syöte, syötä kokonaisluku väliltä 0-10")
+      print("")
+      continue
+
+    if valitseOsio == 0:
       print("Suljetaan ohjelma")
       break
 
-    else:
-      print("Syötä vaadittu arvo")
-      print()
+    elif valitseOsio == 1:
+      Osio1()
+    elif valitseOsio == 2:
+      Osio2()
+    elif valitseOsio == 3:
+      print("-- Ohjeet --")
+    elif valitseOsio == 4:
+      Osio4()
+    elif valitseOsio == 5:
+      Osio5()
+    elif valitseOsio == 6:
+      Osio6()
+    elif valitseOsio == 7:
+      Osio7()
+    elif valitseOsio == 8:
+      Osio8()
+    elif valitseOsio == 9:
+      Osio9()
+    elif valitseOsio == 10:
+      Osio10()
+
 
 #Osion 4 funktio
 def Osio4():
@@ -154,6 +151,7 @@ def Osio6():
 random_numerot = []
 def Osio7():
   print("--Osio 7--")
+  random_numerot.clear()
   x=0
   while (x < 40):
     luku = random.randint(-10,10)
@@ -250,7 +248,7 @@ def Osio9():
       for ip_obj in IPAddresses:
         ip_obj.Printdetails()
 
-      uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä', syötä jotain muuta jos haluat lopettaa ohjelman suorituksen"))
+      uusi_ip = str(input("Haluatko syöttää uuden IP-Osoitteen? Syötä 'K' tai 'Kyllä', syötä jotain muuta jos haluat lopettaa ohjelman suorituksen: "))
       if uusi_ip != "K" and uusi_ip != "Kyllä":
         break
       
